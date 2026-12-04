@@ -1,4 +1,4 @@
-# 🔍 Security Lens
+# Security Lens
 
 ### Advanced VAPT Reconnaissance & CVSS Scoring Suite
 
