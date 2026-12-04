@@ -1,12 +1,10 @@
-# Security Lens 
+# Security Lens: VAPT Reconnaissance & Vulnerability Analysis Toolkit
 
 <p align="left">
-  <a href="https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl">
+  <a href="https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl" target="_blank" rel="noopener noreferrer">
     <strong>Install Security Lens from Chrome Web Store</strong>
   </a>
 </p>
-
-### Advanced VAPT Reconnaissance & CVSS Scoring Suite
 
 **Turn your browser into a powerful security reconnaissance engine.**
 
