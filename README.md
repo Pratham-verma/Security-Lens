@@ -1,4 +1,4 @@
-# Security Lens: VAPT Reconnaissance & Vulnerability Analysis Toolkit
+# Security Lens: Vulnerability Assessment Toolkit
 
 <p align="left">
   <a href="https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl" target="_blank" rel="noopener noreferrer">
