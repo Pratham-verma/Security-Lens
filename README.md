@@ -1,4 +1,10 @@
-# Security Lens
+# Security Lens 
+
+<p align="left">
+  <a href="https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl">
+    <strong>Install Security Lens from Chrome Web Store</strong>
+  </a>
+</p>
 
 ### Advanced VAPT Reconnaissance & CVSS Scoring Suite
 
@@ -7,13 +13,6 @@
 Security Lens is an advanced Chrome extension designed for penetration testers, bug bounty hunters, and cybersecurity professionals. It performs targeted Vulnerability Assessment and Penetration Testing (VAPT) checks against active web applications, helping identify potential security weaknesses with technical evidence, Proofs of Concepts (PoCs), and automated CVSS v3.1 scoring.
 
 From Broken Link Hijacking and JavaScript secret detection to CORS misconfigurations and clickjacking verification, Security Lens streamlines the reconnaissance and manual security testing workflow.
-
-\<p align="center">
-&#x20; \<a href="[https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl](https://chromewebstore.google.com/detail/security-lens/facogfgpfagdjfljaikelikmcpnpmmnl)">
-&#x20;   \<strong>Install Security Lens from Chrome Web Store\</strong>
-&#x20; \</a>
-\</p>
-
 ---
 
 ## 🚀 Key Features
@@ -220,4 +219,8 @@ Cybersecurity Engineer | Penetration Tester | Security Researcher
 
 ---
 
-\<p align="center">   \<strong>Security Lens — Recon. Analyze. Validate. Secure.\</strong>   \<br/>   Built for the cybersecurity community. \</p>
+<p align="center">
+  <strong>Security Lens — Recon. Analyze. Validate. Secure.</strong>
+  <br>
+  Built for the cybersecurity community.
+</p>
